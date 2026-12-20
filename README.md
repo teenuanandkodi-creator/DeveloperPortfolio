@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Teenu Anand Kodi
 
-## MSc Artificial Intelligence Student | Former Accenture Developer
+##  Former Accenture Developer
 
 Welcome to my AI Portfolio.
 
