@@ -1,0 +1,14 @@
+
+claim_id,customer_id,insurance_type,claim_amount,claim_description,expected_category,expected_sentiment
+CLM001,CUST001,Vehicle,45000,"My car was damaged in an accident yesterday and I need help with my claim",Accident,Negative
+CLM002,CUST002,Health,12000,"I submitted my hospital bills last week but have not received reimbursement",Medical,Negative
+CLM003,CUST003,Vehicle,85000,"My vehicle was stolen from the parking area last night",Theft,Negative
+CLM004,CUST004,Property,150000,"Heavy rainfall damaged the roof of my house and caused water leakage",Property Damage,Negative
+CLM005,CUST005,Health,25000,"Thank you for processing my medical reimbursement quickly",Medical,Positive
+CLM006,CUST006,Vehicle,32000,"I want to know the status of my accident insurance claim",Accident,Neutral
+CLM007,CUST007,Property,75000,"Fire damaged several items inside my house",Property Damage,Negative
+CLM008,CUST008,Health,18000,"My health insurance claim was rejected and I need an explanation",Medical,Negative
+CLM009,CUST009,Vehicle,60000,"Someone broke my car window and stole my laptop",Theft,Negative
+CLM010,CUST010,Property,95000,"I am happy with the quick response from the insurance team",Other,Positive
+CLM011,CUST011,Health,42000,"I urgently need reimbursement for my emergency surgery",Medical,Negative
+CLM012,CUST012,Vehicle,28000,"I would like information about the documents needed for my claim",Other,Neutral

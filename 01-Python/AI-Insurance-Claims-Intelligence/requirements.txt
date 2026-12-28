@@ -1,0 +1,12 @@
+
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+python-dotenv
+pytest
+transformers
+torch
+matplotlib
+jupyter
